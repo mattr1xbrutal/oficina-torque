@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oficina mecânica especializada em manutenção, diagnóstico e revisão automotiva.">
+  <title>Oficina Torque — Cuidado completo para seu carro</title>
+  <style>
+    :root{--bg:#101214;--panel:#191d20;--muted:#aeb6bc;--text:#f5f7f8;--accent:#f2a900;--line:#30373c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#101214ed;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}.brand{font-weight:900;letter-spacing:1px;font-size:1.15rem}.brand span{color:var(--accent)}
+    .links{display:flex;gap:24px;color:#d7dde1;font-size:.94rem}.links a:hover{color:var(--accent)}
+    .btn{display:inline-block;background:var(--accent);color:#171717;font-weight:800;padding:12px 19px;border-radius:7px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero{min-height:590px;display:grid;align-items:center;background:linear-gradient(90deg,#101214 0%,#101214ed 42%,#10121450 100%),url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero-content{max-width:650px;padding:90px 0}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.05;margin:14px 0 20px}.hero p{color:#d1d7db;font-size:1.1rem;max-width:540px;margin-bottom:28px}
+    section{padding:76px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.1;margin:8px 0 12px}.section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px}.symbol{width:44px;height:44px;border-radius:10px;background:#f2a9001c;color:var(--accent);display:grid;place-items:center;font-size:1.35rem;font-weight:900}.card h3{margin:17px 0 7px}.card p{margin:0;color:var(--muted)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about img{width:100%;height:360px;object-fit:cover;border-radius:14px;border:1px solid var(--line)}.about h2{font-size:2.5rem;line-height:1.1;margin:10px 0}.checks{padding:0;list-style:none;color:#dce1e4}.checks li{margin:10px 0}.checks li:before{content:'✓';color:var(--accent);font-weight:900;margin-right:10px}
+    .banner{background:linear-gradient(120deg,#29251a,#191d20);border:1px solid #55451d;border-radius:15px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}.banner h2{margin:0 0 6px;font-size:2rem}.banner p{margin:0;color:var(--muted)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-box{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:12px}.contact-box p{color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none}.hero{min-height:520px}.grid{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr}.about img{height:260px}.banner{align-items:flex-start;flex-direction:column}.hero-content{padding:70px 0}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#inicio">OFICINA <span>TORQUE</span></a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+  <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Agendar horário</a>
+</nav></div></header>
+<main>
+  <section class="hero" id="inicio"><div class="wrap"><div class="hero-content">
+    <div class="eyebrow">Confiança em cada quilômetro</div>
+    <h1>Seu carro em boas mãos.</h1>
+    <p>Manutenção automotiva com atenção aos detalhes, transparência no atendimento e cuidado com o que leva você mais longe.</p>
+    <a class="btn" href="#contato">Fale com nossa equipe</a>
+  </div></div></section>
+  <section id="servicos"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Serviços para manter tudo em ordem.</h2><p>Atendimento para manutenção preventiva e corretiva. Consulte a oficina para confirmar disponibilidade e orçamento.</p></div>
+    <div class="grid">
+      <article class="card"><div class="symbol">⚙</div><h3>Revisão preventiva</h3><p>Verificação dos principais sistemas do veículo para ajudar a identificar desgastes e necessidades de manutenção.</p></article>
+      <article class="card"><div class="symbol">⌕</div><h3>Diagnóstico</h3><p>Avaliação de falhas e funcionamento do veículo para orientar o serviço necessário.</p></article>
+      <article class="card"><div class="symbol">◉</div><h3>Freios e suspensão</h3><p>Inspeção dos componentes de frenagem e suspensão, com orçamento antes da execução.</p></article>
+      <article class="card"><div class="symbol">▤</div><h3>Troca de óleo</h3><p>Troca de óleo e filtros conforme as especificações recomendadas para cada veículo.</p></article>
+      <article class="card"><div class="symbol">ϟ</div><h3>Sistema elétrico</h3><p>Verificação de bateria, iluminação, alternador e outros componentes elétricos.</p></article>
+      <article class="card"><div class="symbol">◆</div><h3>Motor</h3><p>Avaliação de ruídos, vazamentos e funcionamento do motor para identificar possíveis problemas.</p></article>
+    </div>
+  </div></section>
+  <section id="sobre"><div class="wrap about">
+    <img src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6b8b5?auto=format&fit=crop&w=1100&q=85" alt="Mecânico trabalhando em um veículo na oficina">
+    <div><div class="eyebrow">Sobre a oficina</div><h2>Serviço claro. Cuidado de verdade.</h2><p class="muted">Na Oficina Torque, nosso compromisso é explicar o que o veículo precisa, apresentar o orçamento e conversar com o cliente antes de realizar qualquer serviço.</p><ul class="checks"><li>Avaliação e orçamento transparentes</li><li>Explicação dos serviços recomendados</li><li>Contato direto com a equipe</li></ul><a class="btn" href="#contato">Entre em contato</a></div>
+  </div></section>
+  <section><div class="wrap"><div class="banner"><div><h2>Está na hora de cuidar do seu carro?</h2><p>Entre em contato e consulte horários e disponibilidade.</p></div><a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+  <section id="contato"><div class="wrap"><div class="section-head"><div class="eyebrow">Fale conosco</div><h2>Vamos conversar?</h2><p>Atualize os dados abaixo com as informações reais da oficina antes de publicar o site.</p></div>
+    <div class="contact"><div class="contact-box"><h3>Informações</h3><p><strong>Telefone:</strong> (00) 00000-0000</p><p><strong>Endereço:</strong> Rua da Oficina, 123 — Sua cidade/UF</p><p><strong>Horário:</strong> Segunda a sexta, das 8h às 18h</p></div><div class="contact-box"><h3>Solicite um orçamento</h3><p>Conte brevemente o que está acontecendo com seu veículo. Nossa equipe poderá orientar o próximo atendimento.</p><a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Oficina Torque. Todos os direitos reservados.</span><span>Site demonstrativo — personalize antes de publicar.</span></div></footer>
+</body></html>
